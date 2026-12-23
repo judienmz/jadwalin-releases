@@ -1,24 +1,24 @@
 {
-  "version": "1.1.0",
-  "build": 12,
+  "version": "1.2.0",
+  "build": 13,
   "min_supported_build": 1,
-  "published_at": "2026-11-19T18:58:18.469Z",
+  "published_at": "2026-12-23T14:33:56.846Z",
   "notes": "",
   "apks": {
     "arm64-v8a": {
-      "url": "https://github.com/judienmz/jadwalin-releases/releases/download/v1.1.0/jadwalin-1.1.0-arm64-v8a.apk",
-      "sha256": "80a6311b295569b9b3d9af766f6eba3704d895bffdac5a17efa964028e51328f",
-      "size": 36131930
+      "url": "https://github.com/judienmz/jadwalin-releases/releases/download/v1.2.0/jadwalin-1.2.0-arm64-v8a.apk",
+      "sha256": "e36f581d6bae5dfb4268998e5d06cd1a34dd240c969f645d987aa5907d0d59ae",
+      "size": 36228088
     },
     "armeabi-v7a": {
-      "url": "https://github.com/judienmz/jadwalin-releases/releases/download/v1.1.0/jadwalin-1.1.0-armeabi-v7a.apk",
-      "sha256": "93326f6645430597e65f6a9851514a9c1aece9bc59606fd43e8c8988291a2dd7",
-      "size": 32198348
+      "url": "https://github.com/judienmz/jadwalin-releases/releases/download/v1.2.0/jadwalin-1.2.0-armeabi-v7a.apk",
+      "sha256": "286cc15b74ab06b2e1cfac4eff74efe8f23c3d82bd6fdbab43e82b261124a8f5",
+      "size": 32360042
     },
     "x86_64": {
-      "url": "https://github.com/judienmz/jadwalin-releases/releases/download/v1.1.0/jadwalin-1.1.0-x86_64.apk",
-      "sha256": "6d721ccfe52f2815be7e4daa8f4ce12d57bbed37bc601e1e520a98ea43249d4c",
-      "size": 38622293
+      "url": "https://github.com/judienmz/jadwalin-releases/releases/download/v1.2.0/jadwalin-1.2.0-x86_64.apk",
+      "sha256": "5306ccfaaaccbd7240dd9064d78b9150e440ee263ba96e3bf5152da7e8c1d683",
+      "size": 38718451
     }
   }
 }
